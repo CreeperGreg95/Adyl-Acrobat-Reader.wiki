@@ -5,15 +5,15 @@ https://github.com/CreeperGreg95/Adyl-Acrobat-Reader/releases/tag/2022.03.18.1
 
 Screenshots of the app :
 
-The startup
+The startup :
 
 ![image](https://user-images.githubusercontent.com/80602809/159356175-ed051724-4e8a-4fda-b745-9383016f3445.png)
 
-The patch notes
+The patch notes :
 
 ![image](https://user-images.githubusercontent.com/80602809/159356257-39660148-358c-489c-af54-69d6c5c75c68.png)
 
-The main menu 
+The main menu :
 
 ![image](https://user-images.githubusercontent.com/80602809/159356300-79238b31-3260-4d01-9ad8-f971958508b9.png)
 
